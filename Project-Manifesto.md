@@ -1,1 +1,1 @@
-Welcome to the Quake-Level wiki!
+Project Manifesto
