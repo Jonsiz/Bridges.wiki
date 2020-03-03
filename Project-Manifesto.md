@@ -1,1 +1,3 @@
-Project Manifesto
+# Project Manifesto
+
+Th level is intended to keep the players at a constant running pace where the only time slow down is when making a sharp turn. It consists of multiple large bridges that sit over a vat of lava, the best weapon, the rocket launcher can be found at the very center of the map. However attempting to go for the weapon can be risky, as the the higher bridges overlook the spawn of these rockets. Visually it seems to be some sort of ruined building, now floating on a lake of lava.
