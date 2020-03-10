@@ -10,3 +10,8 @@ Huzzah! So I went ahead and made the map in illustrator and updated the other pa
 
 ![](https://user-images.githubusercontent.com/44684367/76167340-dc91f200-6133-11ea-91a6-a79a2d6f805f.png)
 So most of the work was already done in class. The only thing I edited on the map post-class was a build a teleporter frame and randomize spawn locations. The maps time to kill is intentionally very short, the teleporters will allow you to cross the map diagonally without risking a run through the center (They are not set up yet, they will be once i figure out how to do that.) Power-ups litter the battlefield, with two invisibility power-ups on high bridge, armor on low bridge, and new to the map design, floating platforms. On these platforms are the refill for the rocket in the center of low bridge as well as health packs. Meanwhile on the stairs leading up to high bridge is my favorite gun, the lightning gun, with ammo for it immediately to the left or right depending on which stair you took. This is to force combat between two people coming up the stairs, who both want ammo for the lightning gun. The spawn locations are all over the place, but with no cover I needed to balance it by having a large amount of spawn locations, none of these spawn locations will look directly at any other spawns, all are slightly off center and far enough that the standard shotgun does very little damage. 
+
+### Project Journal - Entry 4 1:35pm 3/10/20
+
+Not much to update here, just wanted to plug my youtube video describing my design processes. 
+[Youtube Design Thoughts](https://youtu.be/EL22OCLV-SQ)
