@@ -15,3 +15,10 @@ So most of the work was already done in class. The only thing I edited on the ma
 
 Not much to update here, just wanted to plug my youtube video describing my design processes. 
 [Youtube Design Thoughts](https://youtu.be/EL22OCLV-SQ)
+
+
+# Form Feedback and Production Cycle
+### Project Journal - Entry 5 - 5:22 pm 3/17/20 - 
+The play-test feedback was pretty honest. The map set out what it was intended to do, which was to create a constant chaotic killing spree. Items were clearly placed how the meant to be, and it showed. However one big thing that I had not considered that I will probably change come the next update is the fact that currently the corners of the map feel like amazing places to camp from. As you gain access to armor, health, and the lightning gun. However! The teleporters should be working in my next update, whose spawn exit I will be placing on major fighting spots, allowing telefrags more often if camping were to occur.
+
+
