@@ -18,7 +18,8 @@ Not much to update here, just wanted to plug my youtube video describing my desi
 
 
 # Form Feedback and Production Cycle
-### Project Journal - Entry 5 - 5:22 pm 3/17/20 - 
+### Project Journal - Entry 5 - 5:22 pm 3/17/20 
 The play-test feedback was pretty honest. The map set out what it was intended to do, which was to create a constant chaotic killing spree. Items were clearly placed how the meant to be, and it showed. However one big thing that I had not considered that I will probably change come the next update is the fact that currently the corners of the map feel like amazing places to camp from. As you gain access to armor, health, and the lightning gun. However! The teleporters should be working in my next update, whose spawn exit I will be placing on major fighting spots, allowing telefrags more often if camping were to occur.
 
-
+### Project Journal - Entry 5 - 5:31 pm 3/17/20 
+I think the major hurdle for my map at least has been the corner sections as already stated. I had originally designed them as jumps, but I had some of my peers do a quick walk through and noticed a major problem. They kept trying to make impossible jumps from the smaller side of the lower bridge. So instead I converted the jump to a walk-able platform. In the current play tests this seemed to fix the issue.
