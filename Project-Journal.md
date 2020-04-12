@@ -25,3 +25,16 @@ However! The teleporters should be working by the next playtest, whose spawn exi
 
 ### Project Journal - Entry 5 - 5:31 pm 3/17/20 
 I think the major hurdle for my map at least has been the corner sections as already stated. I had originally designed them as jumps, but I had some of my peers do a quick walk through and noticed a major problem. They kept trying to make impossible jumps from the smaller side of the lower bridge. So instead I converted the jump to a walk-able platform. In the current play tests this seemed to fix the issue.
+
+### Project Journal - Final Entry - 4:10 pm 4/12/20
+Well quarantine is great! That was a lie by the way. It's awful. However it does leave me with a lot of time to work. Since last month I've almost completely revamped the map. 
+![](https://user-images.githubusercontent.com/44684367/79080573-af5cd480-7cdb-11ea-82c2-dc2e03d55581.png)
+
+The core concept is still there, long bridges, both high and low. However, the map now features 6 working teleporters. 4 that allow the player to jump in and teleport across the map diagonally, and another two that encourage fighting away from the corners of the map by teleporting you into the sky and then having you drop down into the high bridge. Additionally I have removed the armor on the corners of the map replacing them with a large stockpile of cells for the lightning gun, and placed pillars that climb up in the central part of the map, these have rockets on them, encouraging a fight where i wanted it, in the center. 
+![](https://user-images.githubusercontent.com/44684367/79080574-b1269800-7cdb-11ea-94f4-f6b48775c500.png)
+
+The fact that you can either take a quick teleport up to high bridge, or a rocket jump, or stairs, or pillar parkour means that high bridge no longer provides such an overwhelming advantage. Likewise the pillars provide more cover, making it harder to shoot someone going into the center from the outer ring and vice versa. I still didn't want fully walled cover and having a floating bridge felt slightly wrong, as to why pillars were my go to. They serve as structural integrity and cover for the death match players. Even the jumps on the outside have been redone, you can see that that they are no longer symmetrical. The jump is still possible, but you have a hard jump and easy jump on either side of the map.
+
+![](https://user-images.githubusercontent.com/44684367/79080575-b1bf2e80-7cdb-11ea-8a09-16b6341bda61.png)
+
+Overall the map has finally reached a stage I'm proud of, one I'm comfortable releasing.
